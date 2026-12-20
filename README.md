@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi there 👋, I'm Samarth Patil
 
-<!--
-**samarth0-tech/samarth0-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student | Aspiring Software Developer | Problem Solver
 
-Here are some ideas to get you started:
+I'm a third-year Integrated M.Tech Software Engineering student at **VIT Vellore**, passionate about building practical software applications and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Studying Integrated M.Tech in Software Engineering at VIT Vellore
+- 💻 Interested in Full-Stack Development, Data Structures & Algorithms, and Software Engineering
+- 🚀 Building projects that solve real-world problems
+- 🌱 Currently strengthening my C++ and DSA fundamentals
+- 🎯 Preparing for software engineering internships and placements
+
+---
+
+### 🛠️ Tech Stack
+
+**Programming Languages**
+
+C | C++ | Java | JavaScript | TypeScript
+
+**Frontend Development**
+
+HTML | CSS | React | Next.js | Tailwind CSS
+
+**Backend Development**
+
+Node.js | Express.js | REST APIs
+
+**Database & Tools**
+
+PostgreSQL | Prisma | Git | GitHub | Docker | VS Code
+
+---
+
+### 🚀 Featured Projects
+
+**1. CodeMentor AI**
+
+An AI-powered coding interview preparation platform with coding practice, AI feedback, mock interviews, and learning paths.
+
+- [GitHub Repository](https://github.com/samarth0-tech/codementor_ai)
+- [Live Demo](https://codementor-web-urws.onrender.com/)
+
+**2. Personal Portfolio**
+
+My personal portfolio showcasing my projects, skills, and development journey.
+
+- [Portfolio Website](https://samarth-patil-portfolio-xcfe.netlify.app/)
+- [GitHub Repository](https://github.com/samarth0-tech/Portfolio)
+
+**3. LinkVault**
+
+A URL shortener and analytics dashboard project currently in development.
+
+---
+
+### 🤝 Connect With Me
+
+- LinkedIn: [Samarth Patil](https://www.linkedin.com/in/samarthvpatil)
+- Portfolio: [Visit Website](https://samarth-patil-portfolio-xcfe.netlify.app/)
+- Email: samarthvpatil2005@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
