@@ -14,22 +14,25 @@ I'm a third-year Integrated M.Tech Software Engineering student at **VIT Vellore
 
 ### 🛠️ Tech Stack
 
-**Programming Languages**
+#### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts" />
+</p>
 
-C | C++ | Java | JavaScript | TypeScript
+#### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+</p>
 
-**Frontend Development**
+#### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
-HTML | CSS | React | Next.js | Tailwind CSS
-
-**Backend Development**
-
-Node.js | Express.js | REST APIs
-
-**Database & Tools**
-
-PostgreSQL | Prisma | Git | GitHub | Docker | VS Code
-
+#### Database & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,docker,git,github,vscode" />
+</p>
 ---
 
 ### 🚀 Featured Projects
