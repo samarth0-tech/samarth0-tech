@@ -36,25 +36,53 @@ I'm a third-year Integrated M.Tech Software Engineering student at **VIT Vellore
 
 ---
 
+
 ### 🚀 Featured Projects
 
-**1. CodeMentor AI**
+#### 1. CodeMentor AI — AI-Powered Coding Interview Platform
 
-An AI-powered coding interview preparation platform with coding practice, AI feedback, mock interviews, and learning paths.
+An AI-powered platform designed to help students prepare for technical interviews through coding practice, AI feedback, mock interviews, and guided learning paths.
 
-- [GitHub Repository](https://github.com/samarth0-tech/codementor_ai)
-- [Live Demo](https://codementor-web-urws.onrender.com/)
+**Highlights:**
+- Coding practice with multiple programming languages.
+- AI-powered code reviews and progressive hints.
+- Mock interview and assessment modes.
+- Personalized learning paths.
 
-**2. Personal Portfolio**
+**Tech Stack:** Next.js, React, TypeScript, Node.js, Express.js, PostgreSQL, Prisma, Groq AI.
 
-My personal portfolio showcasing my projects, skills, and development journey.
+- 🔗 [Live Demo](https://codementor-web-urws.onrender.com/)
+- 💻 [GitHub Repository](https://github.com/samarth0-tech/codementor_ai)
 
-- [Portfolio Website](https://samarth-patil-portfolio-xcfe.netlify.app/)
-- [GitHub Repository](https://github.com/samarth0-tech/Portfolio)
+---
 
-**3. LinkVault**
+#### 2. Personal Portfolio Website
 
-A URL shortener and analytics dashboard project currently in development.
+A personal portfolio showcasing my education, technical skills, projects, and development journey.
+
+**Highlights:**
+- Responsive portfolio design.
+- Project showcase.
+- Contact and professional profile links.
+
+**Tech Stack:** React, TypeScript, HTML, CSS.
+
+- 🌐 [Visit Portfolio](https://samarth-patil-portfolio-xcfe.netlify.app/)
+- 💻 [GitHub Repository](https://github.com/samarth0-tech/Portfolio)
+
+---
+
+#### 3. LinkVault — URL Shortener & Analytics Dashboard
+
+A project currently in development to create shortened URLs, generate QR codes, and track link analytics.
+
+**Planned Features:**
+- Short URL generation.
+- QR code generation.
+- Click tracking and analytics dashboard.
+
+**Status:** 🚧 In Development
+
 
 ---
 
