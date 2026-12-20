@@ -33,6 +33,7 @@ I'm a third-year Integrated M.Tech Software Engineering student at **VIT Vellore
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,prisma,docker,git,github,vscode" />
 </p>
+
 ---
 
 ### 🚀 Featured Projects
@@ -56,6 +57,21 @@ My personal portfolio showcasing my projects, skills, and development journey.
 A URL shortener and analytics dashboard project currently in development.
 
 ---
+
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=samarth0-tech&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarth0-tech&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=samarth0-tech&theme=tokyonight&hide_border=true" />
+</p>
+
 
 ### 🤝 Connect With Me
 
